@@ -2,22 +2,22 @@
     {
         "district": "north kimberley",
         "danger": "moderate",
-        "fdi": 16
+        "fdi": 14
     },
     {
         "district": "dampier derby coast",
         "danger": "moderate",
-        "fdi": 20
+        "fdi": 17
     },
     {
         "district": "south kimberley coast",
         "danger": "moderate",
-        "fdi": 14
+        "fdi": 13
     },
     {
         "district": "kimberley inland north",
         "danger": "moderate",
-        "fdi": 19
+        "fdi": 16
     },
     {
         "district": "kimberley inland south",
@@ -27,12 +27,12 @@
     {
         "district": "north interior",
         "danger": "no rating",
-        "fdi": 11
+        "fdi": 10
     },
     {
         "district": "central pilbara",
         "danger": "moderate",
-        "fdi": 20
+        "fdi": 17
     },
     {
         "district": "hedland",
@@ -42,196 +42,196 @@
     {
         "district": "burrup",
         "danger": "high",
-        "fdi": 42
+        "fdi": 28
     },
     {
         "district": "ashburton inland",
         "danger": "high",
-        "fdi": 35
+        "fdi": 33
     },
     {
         "district": "ashburton coast",
-        "danger": "extreme",
-        "fdi": 57
-    },
-    {
-        "district": "exmouth gulf coast",
-        "danger": "extreme",
-        "fdi": 50
-    },
-    {
-        "district": "west interior",
-        "danger": "high",
-        "fdi": 24
-    },
-    {
-        "district": "gascoyne inland",
-        "danger": "high",
-        "fdi": 31
-    },
-    {
-        "district": "south murchison",
-        "danger": "high",
-        "fdi": 32
-    },
-    {
-        "district": "gascoyne coast",
-        "danger": "high",
-        "fdi": 41
-    },
-    {
-        "district": "mid west",
-        "danger": "high",
-        "fdi": 37
-    },
-    {
-        "district": "north midlands",
-        "danger": "high",
-        "fdi": 40
-    },
-    {
-        "district": "lesueur",
-        "danger": "high",
-        "fdi": 31
-    },
-    {
-        "district": "watheroo",
-        "danger": "high",
-        "fdi": 44
-    },
-    {
-        "district": "central interior",
-        "danger": "moderate",
-        "fdi": 15
-    },
-    {
-        "district": "south interior",
-        "danger": "moderate",
-        "fdi": 18
-    },
-    {
-        "district": "eucla",
-        "danger": "moderate",
-        "fdi": 20
-    },
-    {
-        "district": "north goldfields",
-        "danger": "moderate",
-        "fdi": 22
-    },
-    {
-        "district": "south goldfields",
-        "danger": "moderate",
-        "fdi": 15
-    },
-    {
-        "district": "karroun",
-        "danger": "high",
-        "fdi": 43
-    },
-    {
-        "district": "lockwood",
-        "danger": "high",
-        "fdi": 48
-    },
-    {
-        "district": "mortlock",
         "danger": "high",
         "fdi": 47
     },
     {
-        "district": "avon",
-        "danger": "high",
-        "fdi": 43
-    },
-    {
-        "district": "swan inland north",
+        "district": "exmouth gulf coast",
         "danger": "high",
         "fdi": 46
     },
     {
-        "district": "swan coastal north",
+        "district": "west interior",
+        "danger": "moderate",
+        "fdi": 20
+    },
+    {
+        "district": "gascoyne inland",
         "danger": "high",
-        "fdi": 35
+        "fdi": 29
     },
     {
-        "district": "perth inner",
-        "danger": "no rating",
-        "fdi": 10
-    },
-    {
-        "district": "swan inland south",
+        "district": "south murchison",
         "danger": "high",
-        "fdi": 33
+        "fdi": 29
     },
     {
-        "district": "swan coastal south",
+        "district": "gascoyne coast",
+        "danger": "high",
+        "fdi": 34
+    },
+    {
+        "district": "mid west",
         "danger": "high",
         "fdi": 26
     },
     {
-        "district": "rottnest",
-        "danger": "no rating",
-        "fdi": 9
-    },
-    {
-        "district": "brockman",
+        "district": "north midlands",
         "danger": "high",
-        "fdi": 28
+        "fdi": 29
     },
     {
-        "district": "geographe",
+        "district": "lesueur",
         "danger": "moderate",
         "fdi": 19
     },
     {
-        "district": "blackwood",
-        "danger": "high",
-        "fdi": 27
-    },
-    {
-        "district": "capes",
-        "danger": "moderate",
-        "fdi": 22
-    },
-    {
-        "district": "southern forests",
-        "danger": "moderate",
-        "fdi": 19
-    },
-    {
-        "district": "roe",
-        "danger": "high",
-        "fdi": 43
-    },
-    {
-        "district": "arthur",
-        "danger": "high",
-        "fdi": 38
-    },
-    {
-        "district": "lakes",
-        "danger": "high",
-        "fdi": 37
-    },
-    {
-        "district": "stirling north",
-        "danger": "high",
-        "fdi": 36
-    },
-    {
-        "district": "stirling west",
+        "district": "watheroo",
         "danger": "high",
         "fdi": 30
     },
     {
-        "district": "stirling coast",
+        "district": "central interior",
+        "danger": "moderate",
+        "fdi": 17
+    },
+    {
+        "district": "south interior",
+        "danger": "moderate",
+        "fdi": 17
+    },
+    {
+        "district": "eucla",
+        "danger": "moderate",
+        "fdi": 22
+    },
+    {
+        "district": "north goldfields",
+        "danger": "high",
+        "fdi": 26
+    },
+    {
+        "district": "south goldfields",
+        "danger": "moderate",
+        "fdi": 16
+    },
+    {
+        "district": "karroun",
         "danger": "high",
         "fdi": 23
     },
     {
-        "district": "fitzgerald",
+        "district": "lockwood",
+        "danger": "high",
+        "fdi": 24
+    },
+    {
+        "district": "mortlock",
+        "danger": "high",
+        "fdi": 30
+    },
+    {
+        "district": "avon",
         "danger": "high",
         "fdi": 26
+    },
+    {
+        "district": "swan inland north",
+        "danger": "high",
+        "fdi": 25
+    },
+    {
+        "district": "swan coastal north",
+        "danger": "moderate",
+        "fdi": 19
+    },
+    {
+        "district": "perth inner",
+        "danger": "no rating",
+        "fdi": 7
+    },
+    {
+        "district": "swan inland south",
+        "danger": "moderate",
+        "fdi": 16
+    },
+    {
+        "district": "swan coastal south",
+        "danger": "moderate",
+        "fdi": 16
+    },
+    {
+        "district": "rottnest",
+        "danger": "no rating",
+        "fdi": 7
+    },
+    {
+        "district": "brockman",
+        "danger": "moderate",
+        "fdi": 17
+    },
+    {
+        "district": "geographe",
+        "danger": "moderate",
+        "fdi": 16
+    },
+    {
+        "district": "blackwood",
+        "danger": "moderate",
+        "fdi": 21
+    },
+    {
+        "district": "capes",
+        "danger": "moderate",
+        "fdi": 18
+    },
+    {
+        "district": "southern forests",
+        "danger": "moderate",
+        "fdi": 18
+    },
+    {
+        "district": "roe",
+        "danger": "moderate",
+        "fdi": 22
+    },
+    {
+        "district": "arthur",
+        "danger": "moderate",
+        "fdi": 22
+    },
+    {
+        "district": "lakes",
+        "danger": "high",
+        "fdi": 23
+    },
+    {
+        "district": "stirling north",
+        "danger": "high",
+        "fdi": 25
+    },
+    {
+        "district": "stirling west",
+        "danger": "high",
+        "fdi": 23
+    },
+    {
+        "district": "stirling coast",
+        "danger": "moderate",
+        "fdi": 22
+    },
+    {
+        "district": "fitzgerald",
+        "danger": "moderate",
+        "fdi": 22
     }
 ]
