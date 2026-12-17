@@ -27,7 +27,7 @@
     {
         "district": "north interior",
         "danger": "no rating",
-        "fdi": 10
+        "fdi": 11
     },
     {
         "district": "central pilbara",
@@ -62,7 +62,7 @@
     {
         "district": "west interior",
         "danger": "moderate",
-        "fdi": 21
+        "fdi": 22
     },
     {
         "district": "gascoyne inland",
@@ -82,7 +82,7 @@
     {
         "district": "mid west",
         "danger": "high",
-        "fdi": 29
+        "fdi": 30
     },
     {
         "district": "north midlands",
@@ -92,7 +92,7 @@
     {
         "district": "lesueur",
         "danger": "high",
-        "fdi": 27
+        "fdi": 28
     },
     {
         "district": "watheroo",
@@ -112,7 +112,7 @@
     {
         "district": "eucla",
         "danger": "moderate",
-        "fdi": 21
+        "fdi": 20
     },
     {
         "district": "north goldfields",
@@ -127,12 +127,12 @@
     {
         "district": "karroun",
         "danger": "high",
-        "fdi": 33
+        "fdi": 32
     },
     {
         "district": "lockwood",
         "danger": "high",
-        "fdi": 33
+        "fdi": 32
     },
     {
         "district": "mortlock",
@@ -142,12 +142,12 @@
     {
         "district": "avon",
         "danger": "high",
-        "fdi": 30
+        "fdi": 29
     },
     {
         "district": "swan inland north",
         "danger": "high",
-        "fdi": 37
+        "fdi": 38
     },
     {
         "district": "swan coastal north",
@@ -172,12 +172,12 @@
     {
         "district": "rottnest",
         "danger": "no rating",
-        "fdi": 10
+        "fdi": 9
     },
     {
         "district": "brockman",
         "danger": "high",
-        "fdi": 23
+        "fdi": 24
     },
     {
         "district": "geographe",
@@ -191,8 +191,8 @@
     },
     {
         "district": "capes",
-        "danger": "moderate",
-        "fdi": 22
+        "danger": "high",
+        "fdi": 24
     },
     {
         "district": "southern forests",
@@ -202,7 +202,7 @@
     {
         "district": "roe",
         "danger": "high",
-        "fdi": 27
+        "fdi": 26
     },
     {
         "district": "arthur",
@@ -217,17 +217,17 @@
     {
         "district": "stirling north",
         "danger": "high",
-        "fdi": 31
+        "fdi": 32
     },
     {
         "district": "stirling west",
         "danger": "high",
-        "fdi": 24
+        "fdi": 25
     },
     {
         "district": "stirling coast",
         "danger": "high",
-        "fdi": 24
+        "fdi": 25
     },
     {
         "district": "fitzgerald",
